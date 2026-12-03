@@ -1,0 +1,29 @@
+{
+  "chainId": 8453,
+  "network": "Base Mainnet",
+  "version": "1.0.0",
+  "deployedAtBlock": 63740955,
+  "owner": "0x6EB664614595745127842aeD2c80a3f155AA43E9",
+  "contracts": {
+    "CoindroidRegistry": "0x5eA6562fF56B75C9D857F5e2Eef63396b6EC0dfd",
+    "FeeVault": "0x3747be7038Da855eA0fBA253E44bc57A00f1A72a",
+    "MarketRegistry": "0x5182D8CaEF63a2859Daa1F4Ff1Ac23A6b75b8a52",
+    "TokenLocker": "0x6A16817f4a3B1230E9654DF9CeC8Fc063246Ee68",
+    "TokenBasic": "0x44809C1BA5fac6f264E00adA3D420B8A8A47B163",
+    "TokenBasicPermit": "0x8F7BB275D87362eD71a4dbF6DaE3c7E3c972C527",
+    "TokenOwned": "0xB6c0CC1D228F26E4C220b8226772C216fb89F677",
+    "TokenOwnedPermit": "0x0b12f011Edb459D6B3691e0caFEb0e3106b9bfA9",
+    "TokenVotes": "0x9b9753b2f7F3F791E5dFaA3E49b0289e292A0a75",
+    "MerkleAirdrop": "0x89e890C21e4efF9900345304f00d14E35b8D2e10",
+    "StakingPool": "0x842DbeA30b9caA1464957B4e29Ca5d7E1bC8670A",
+    "MigrationPool": "0xfA2aEA8a4C5bbC44176ddF57156ce430c0934004"
+  },
+  "notInThisRepository": {
+    "LaunchFactory": "0x88468a50F5E3651DaF338D07ADCbF4098e8770f5",
+    "MarketFactory": "0xA1e7c2b88f2D61a233CA0cEC7AE3Bf414363cd10",
+    "AirdropFactory": "0x58e8813Fa497f25b87b21e004530926DCD1f5cE4",
+    "LockFactory": "0x3c1F1d547D5bb3C07a663dfCd7a2360Fd143667e",
+    "StakingFactory": "0x5D5863FA2915B9de675Ff05941a0246da6fa6753",
+    "MigrationFactory": "0x11f127f877986E0E2c856C5Fd2ec9B16dEe5ea97"
+  }
+}

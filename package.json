@@ -1,0 +1,16 @@
+{
+  "name": "coindroid-contract",
+  "version": "1.0.0",
+  "private": true,
+  "license": "UNLICENSED",
+  "description": "Part of the Coindroid contracts on BNB Smart Chain and Base, published for reading and checking against the deployed contracts (factories not included)",
+  "scripts": {
+    "build": "forge build",
+    "test": "forge test"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.7.0",
+    "@openzeppelin/contracts-upgradeable": "5.7.0",
+    "forge-std": "github:foundry-rs/forge-std#v1.9.7"
+  }
+}

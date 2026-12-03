@@ -1,0 +1,37 @@
+# Part of the Coindroid contracts on BNB Smart Chain (chain ID 56) and Base (chain ID 8453).
+# Compiler settings are the ones the deployed contracts were built and verified with: keep them unchanged.
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+libs = ["node_modules"]
+solc_version = "0.8.38"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 10_000
+via_ir = false
+bytecode_hash = "ipfs"
+cbor_metadata = true
+ignored_warnings_from = ["node_modules"]
+
+[profile.default.fuzz]
+runs = 1_000
+seed = "0xc0d401d"
+
+# Public RPC endpoints, for reading the deployed contracts: `cast call ... --rpc-url bsc`
+[rpc_endpoints]
+bsc = "https://bsc-dataseed.bnbchain.org"
+base = "https://mainnet.base.org"
+
+[lint]
+# Timelocks compare block.timestamp on purpose (granularity: hours/days).
+exclude_lints = ["block-timestamp"]
+ignore = ["test/**"]
+
+[fmt]
+line_length = 120
+tab_width = 4
+bracket_spacing = false
+int_types = "long"
+quote_style = "double"
+number_underscore = "thousands"
